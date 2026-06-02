@@ -1,0 +1,125 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  padding: 0px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: #dadada;
+}
+.parent{ 
+  width: 100%;
+  
+  padding: 20px;
+  display: flex; 
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card{
+  width: 300px; 
+  height: auto;
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 20px;
+  display: flex; 
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.card div{
+  width: 100%;
+}
+.card .top{
+  display: flex; 
+  justify-content: space-between;
+  align-items: top;
+  margin-bottom: 25px; 
+}
+.top .status{ 
+  font-size: 14px;
+  font-weight: 500; 
+  background-color: rgb(54, 226, 140);
+  color: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+
+}
+.top .pay{
+  color: #181717;
+  font-size: 16px;
+  font-weight: 500; 
+}
+.card .profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  padding: 2px;
+  margin-bottom: 10px;
+}
+.profile-info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile-info h2{
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+} 
+.profile-info p{
+  font-size: 14px;
+  color: #555;
+}
+.card .tags{
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  align-items: center;
+  text-align: center;
+}
+.tags h4{
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #eee;
+  color: #333;
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+.profile-text{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center  ;
+}
+.profile-text p{
+  font-size: 14px;
+  color: #555;
+}
+.card .bottom{
+  border-top: 1px solid #eee;
+}
+.card button{
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  display: inline-block;
+  width: 100%;
+}
+.card button:hover{
+  background-color: #0056b3;
+}
